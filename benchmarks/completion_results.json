@@ -1,0 +1,16 @@
+{
+    "sync": {
+        "orders": 10,
+        "average_ms": 327.19,
+        "median_ms": 324.97,
+        "minimum_ms": 321.31,
+        "maximum_ms": 339.21
+    },
+    "async": {
+        "orders": 10,
+        "average_ms": 1005.19,
+        "median_ms": 949.43,
+        "minimum_ms": 917.43,
+        "maximum_ms": 1188.03
+    }
+}
